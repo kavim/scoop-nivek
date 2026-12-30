@@ -1,0 +1,39 @@
+{
+    "version": "1.0.0",
+    "description": "Editor leve e escuro de texto e Markdown para Windows, da Nivek Code.",
+    "homepage": "https://nivekcode.com/read",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://nivekcode.com/read"
+    },
+    "notes": "Nivek Code. O instalador nao tem assinatura digital; o Scoop baixa e extrai o instalador sem passar pelo navegador.",
+    "architecture": {
+        "64bit": {
+            "url": "https://products.nivekcode.com/read/download/NivekRead-1.0.0-setup.exe",
+            "hash": "518341ff2fbd3a78fac8ebb7ef6b74bff0f8f8432cf5e483e097f8005133cdb1"
+        }
+    },
+    "innosetup": true,
+    "bin": "nivek-read.exe",
+    "shortcuts": [
+        [
+            "nivek-read.exe",
+            "Nivek Read"
+        ]
+    ],
+    "checkver": {
+        "url": "https://products.nivekcode.com/read/update/latest.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://products.nivekcode.com/read/download/NivekRead-$version-setup.exe",
+                "hash": {
+                    "url": "https://products.nivekcode.com/read/update/latest.json",
+                    "jsonpath": "$.sha256"
+                }
+            }
+        }
+    }
+}
