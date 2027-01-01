@@ -1,4 +1,4 @@
-# scoop-nivek
+# scoop-bucket
 
 Bucket do [Scoop](https://scoop.sh) com os programas da Nivek Code.
 
@@ -7,8 +7,8 @@ Bucket do [Scoop](https://scoop.sh) com os programas da Nivek Code.
 Editor leve e escuro de texto e Markdown para Windows: https://nivekcode.com/read
 
 ~~~powershell
-scoop bucket add nivek https://github.com/kavim/scoop-nivek
-scoop install nivek/nivek-read
+scoop bucket add thenivekcode https://github.com/thenivekcode/scoop-bucket
+scoop install thenivekcode/nivek-read
 ~~~
 
 Para atualizar: `scoop update nivek-read`. Para remover: `scoop uninstall nivek-read`.
